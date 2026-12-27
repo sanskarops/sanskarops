@@ -1,0 +1,11 @@
+{
+  "title": "Skill Radar",
+  "axes": [
+    { "label": "AWS / Cloud", "value": 80 },
+    { "label": "Python", "value": 75 },
+    { "label": "C++", "value": 70 },
+    { "label": "Figma / UI", "value": 78 },
+    { "label": "Git / GitHub", "value": 72 },
+    { "label": "Deployment", "value": 76 }
+  ]
+}

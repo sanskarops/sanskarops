@@ -1,0 +1,8 @@
+{
+  "projects": [
+    {
+      "repo": "markethub",
+      "description": "Web project built and deployed on AWS as part of my hands-on cloud computing journey."
+    }
+  ]
+}
